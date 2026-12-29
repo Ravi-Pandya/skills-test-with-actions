@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   python-coverage:
+    name: Python Coverage
     runs-on: ubuntu-latest
 
     steps:
